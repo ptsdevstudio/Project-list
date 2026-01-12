@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Project Pricing</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+  --bg:#050816;
+  --card:#0b122a;
+  --glass:rgba(255,255,255,0.06);
+  --border:rgba(255,255,255,0.12);
+  --blue:#38bdf8;
+  --green:#22c55e;
+  --red:#f87171;
+  --purple:#a78bfa;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background:
+    radial-gradient(circle at top, #1e293b, #020617 60%);
+  color:#e5e7eb;
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:20px;
+}
+
+h1{
+  text-align:center;
+  font-size:32px;
+  background:linear-gradient(90deg,var(--blue),var(--purple));
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  margin-bottom:10px;
+}
+
+.subtitle{
+  text-align:center;
+  opacity:.85;
+  font-size:14px;
+}
+
+.offer-box{
+  margin:25px auto;
+  max-width:700px;
+  padding:18px;
+  border-radius:16px;
+  background:var(--glass);
+  backdrop-filter: blur(12px);
+  border:1px solid var(--border);
+  text-align:center;
+  line-height:1.7;
+  box-shadow:0 0 40px rgba(56,189,248,.15);
+}
+
+.cards{
+  display:grid;
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;
+  margin-top:30px;
+}
+
+.card{
+  background:
+    linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.02)),
+    var(--card);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:18px;
+  position:relative;
+  overflow:hidden;
+  transition:.35s;
+}
+
+.card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:radial-gradient(circle at top left,
+    rgba(56,189,248,.25),transparent 60%);
+  opacity:0;
+  transition:.35s;
+}
+
+.card:hover{
+  transform:translateY(-8px) scale(1.02);
+  box-shadow:0 20px 60px rgba(0,0,0,.6);
+}
+
+.card:hover::before{opacity:1}
+
+.card h2{
+  margin:0 0 10px;
+  font-size:18px;
+  color:var(--blue);
+}
+
+.price{
+  font-size:14px;
+  margin:6px 0;
+}
+
+.p1{color:var(--green); font-weight:600}
+.p2{color:#facc15; font-weight:600}
+.p5{color:#60a5fa; font-weight:600}
+.actual{color:var(--red)}
+
+.badge{
+  position:absolute;
+  top:14px;
+  right:14px;
+  background:linear-gradient(90deg,var(--purple),var(--blue));
+  padding:4px 10px;
+  border-radius:999px;
+  font-size:11px;
+  font-weight:600;
+}
+
+.footer{
+  margin:50px 0 20px;
+  text-align:center;
+  font-size:13px;
+  opacity:.8;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>🔥 Project Pricing</h1>
+<div class="subtitle">Limited launch offer • Slot based pricing</div>
+
+<div class="offer-box">
+🥇 <b>1st Customer</b> → ₹100 / ₹999 / ₹1,580<br>
+🥈 <b>2nd Customer</b> → ₹2,500 / ₹3,999 / ₹5,780<br>
+🥉 <b>First 5 Customers</b> → ₹5,000 / ₹9,999 / ₹13,000<br>
+⛔ After that → <b>Actual Market Price</b>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<span class="badge">POPULAR</span>
+<h2>LMS Platform</h2>
+<div class="price p1">1st: ₹1,580</div>
+<div class="price p2">2nd: ₹5,780</div>
+<div class="price p5">First 5: ₹13,000</div>
+<div class="price actual">Actual: ₹30,000</div>
+</div>
+
+<div class="card">
+<h2>E-Commerce Website</h2>
+<div class="price p1">1st: ₹999</div>
+<div class="price p2">2nd: ₹3,999</div>
+<div class="price p5">First 5: ₹9,999</div>
+<div class="price actual">Actual: ₹25,000</div>
+</div>
+
+<div class="card">
+<h2>Multi-Vendor E-Commerce</h2>
+<div class="price p1">1st: ₹1,580</div>
+<div class="price p2">2nd: ₹5,780</div>
+<div class="price p5">First 5: ₹13,000</div>
+<div class="price actual">Actual: ₹50,000</div>
+</div>
+
+<div class="card">
+<h2>Website Builder</h2>
+<div class="price p1">1st: ₹999</div>
+<div class="price p2">2nd: ₹3,999</div>
+<div class="price p5">First 5: ₹9,999</div>
+<div class="price actual">Actual: ₹28,000</div>
+</div>
+
+<div class="card">
+<h2>Invoice Generator</h2>
+<div class="price p1">1st: ₹100</div>
+<div class="price p2">2nd: ₹2,500</div>
+<div class="price p5">First 5: ₹5,000</div>
+<div class="price actual">Actual: ₹8,000</div>
+</div>
+
+<div class="card">
+<h2>Resume Generator</h2>
+<div class="price p1">1st: ₹100</div>
+<div class="price p2">2nd: ₹2,500</div>
+<div class="price p5">First 5: ₹5,000</div>
+<div class="price actual">Actual: ₹10,000</div>
+</div>
+
+<div class="card">
+<h2>YouTube Clone</h2>
+<div class="price p1">1st: ₹1,580</div>
+<div class="price p2">2nd: ₹5,780</div>
+<div class="price p5">First 5: ₹13,000</div>
+<div class="price actual">Actual: ₹40,000</div>
+</div>
+
+<div class="card">
+<h2>Instagram Clone</h2>
+<div class="price p1">1st: ₹1,580</div>
+<div class="price p2">2nd: ₹5,780</div>
+<div class="price p5">First 5: ₹13,000</div>
+<div class="price actual">Actual: ₹55,000</div>
+</div>
+
+<div class="card">
+<h2>Chatting App</h2>
+<div class="price p1">1st: ₹999</div>
+<div class="price p2">2nd: ₹3,999</div>
+<div class="price p5">First 5: ₹9,999</div>
+<div class="price actual">Actual: ₹22,000</div>
+</div>
+
+</div>
+
+<div class="footer">
+© 2026 • Premium Web Projects • DM to Book Slot
+</div>
+
+</div>
+</body>
+</html>
